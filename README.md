@@ -2,10 +2,10 @@
 
 ### Hi, I'm Jasper! 👋
 
-🔭 I’m currently going to school in the GIT program hoping to learn new skills in Photoshop for more job opportunities.<br/>
-🌱 After graduation, I hope to get a remote job that allows me to travel.<br/>
-👯 I enjoy learning languages (I am multilingual) so that has led me to develop an interest in learning coding<br/>
-💬 I have experience with Adobe Creative Cloud, and in managing Google Maps business accounts.<br/>
+🔭 I recently graduated from ASU with a Graphic Information Technology (GIT) degree with a focus in Commercial Photography and Videography.<br/>
+🌱 After my graduation, I prioritize ongoing skill development staying dedicated to continuous learning and professional growth.<br/>
+👯 My passion for languages (I'm multilingual) has led me to develop an interest in learning coding.<br/>
+💬 I'm experienced with Adobe Creative Cloud, creating/managing Google Maps business accounts, and photography/video production.<br/>
 📫 Reach me at: [LinkedIn](https://www.linkedin.com/in/jasperbot/)<br/>
 😄 Pronouns: He/Him<br/>
 ⚡ My hobbies are making art, going for walks, and playing video games.<br/>
